@@ -1,0 +1,11 @@
+
+Crear Post y Get de objeto
+{
+  "nombre": "Monitor",
+  "pulgadas": 24,
+  "resolucion": "Full HD",
+  "conectividad": "USB",
+  "precio": 199.99
+}
+
+- Almacenar Datos y Visualiar

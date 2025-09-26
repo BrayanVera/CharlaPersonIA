@@ -1,0 +1,24 @@
+
+Crear Post y Get Persona con los siguientes datos
+
+{
+  "name": "John Doe",
+  "age": 30,
+  "email": "john.doe@email.com",
+  "phone": "123-456-7890",
+  "city": "New York"
+}
+
+- Almacenar Datos y Visualiar
+
+
+CREATE TABLE person (
+    id INT AUTO_INCREMENT,
+    name VARCHAR(100),
+    age INT,
+    email VARCHAR(100),
+    phone VARCHAR(20),
+    city VARCHAR(100),
+    PRIMARY KEY (id)
+);
+
